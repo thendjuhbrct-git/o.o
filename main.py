@@ -17,7 +17,7 @@ args = parser.parse_args()
 
 logging.basicConfig(
     level=logging.DEBUG if args.dev else logging.INFO,
-    format='%(asctime)s [%(levelname)s] %(name)s : %(messages)s',
+    format='%(asctime)s [%(levelname)s] %(name)s : %(message)s',
     datefmt='%H:%M:%S',
 )
 logging.getLogger('discord').setLevel(logging.WARNING)

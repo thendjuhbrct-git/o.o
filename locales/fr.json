@@ -1,3 +1,22 @@
 {
-    "ping.response": "🏓 Pong !\n-# Latence: {latency} ms"
+    "partnership.view.representative": "Représentant",
+    "partnership.view.responsible": "Responsable",
+    "partnership.modal_title": "Partenariat",
+    "partnership.modal_ad": "Publicité",
+    "partnership.channel": "Salon",
+    "partnership.role": "Mention",
+    "partnership.member": "Représentant",
+    "partnership.ID": "ID du représentant",
+    "partnership.ID.desc": "A n'utiliser que si le représentant n'est pas sur le serveur",
+    "partnership.error.noguild": "Cette commande ne peut être utilisée que sur un serveur.",
+    "partnership.error.both": "Sélectionnez un membre **ou** saisissez un ID — pas les deux.",
+    "partnership.error.none": "Un membre ou un ID est requis.",
+    "partnership.error.notdigit": "Cet ID n'est pas valide.",
+    "partnership.error.usernotfount": "Aucun utilisateur avec cet ID.",
+    "partnership.error.channelnotfound": "Salon introuvable.",
+    "partnership.error.nopermissions": "Vous ne disposez pas des autorisations nécessaires pour écrire dans ce salon.",
+    "partnership.error.inopermissions": "Je ne dispose pas des autorisations nécessaires pour écrire dans ce salon.",
+    "partnership.sent": "Message de partenariat envoyé avec succès : {url}",
+
+    "ping.response": "🏓 Pong !\n-# Latence: {latency} ms."
 }

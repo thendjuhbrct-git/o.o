@@ -1,3 +1,22 @@
 {
-    "ping.response": "🏓 Pong !\n-# Latency: {latency} ms"
+    "partnership.view.representative": "Representative",
+    "partnership.view.responsible": "Responsible",
+    "partnership.modal_title": "Partnership",
+    "partnership.modal_ad": "Advertisement",
+    "partnership.channel": "Channel",
+    "partnership.role": "Ping",
+    "partnership.member": "Representative",
+    "partnership.ID": "Representative ID",
+    "partnership.ID.desc": "To be used only if the representative is not on the server",
+    "partnership.error.noguild": "This command can only be used on a server.",
+    "partnership.error.both": "Select a member **or** enter an ID — not both.",
+    "partnership.error.none": "A member or an ID is required.",
+    "partnership.error.notdigit": "This ID is not valid.",
+    "partnership.error.usernotfount": "No user with this ID.",
+    "partnership.error.channelnotfound": "Channel not found.",
+    "partnership.error.nopermissions": "You do not have the necessary permissions to write in this channel.",
+    "partnership.error.inopermissions": "I do not have the necessary permissions to write in this channel.",
+    "partnership.sent": "Partnership message sent successfully: {url}",
+
+    "ping.response": "🏓 Pong !\n-# Latency: {latency} ms."
 }
