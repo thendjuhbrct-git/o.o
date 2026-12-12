@@ -1,7 +1,7 @@
 [![release](https://img.shields.io/github/v/release/thendjuhbrct-git/o.o?style=for-the-badge&label=version%20number&logo=github&logoColor=white)](https://github.com/thendjuhbrct-git/o.o/releases)
 [![license](https://img.shields.io/badge/MIT-red?style=for-the-badge&label=license&logo=opensourceinitiative&logoColor=white)](LICENSE)
 
-# o.o
+# o.o
 
 A friendly multipurpose Discord bot for community servers, written in Python with [discord.py](https://discordpy.readthedocs.io/).
 
@@ -20,6 +20,7 @@ A friendly multipurpose Discord bot for community servers, written in Python wit
 | Command | Description |
 |---|---|
 | `/ping` | Returns the bot's latency in ms |
+| `/partnership` | Send a partnership advertisement with a representative, a manager, and a mention |
 
 <!-- Add new commands to this table -->
 
