@@ -36,7 +36,7 @@ class PartnershipModal(discord.ui.Modal):
     def __init__(self, lng: str):
         super().__init__(title=i18n(lng, 'partnership.modal_title'))
 
-        self.text_input = discord.ui.TextInput(style=discord.TextStyle.paragraph, max_length=2500)
+        self.text_input = discord.ui.TextInput(style=discord.TextStyle.paragraph, max_length=1500)
         self.channel_select = discord.ui.ChannelSelect(channel_types=[discord.ChannelType.text], required=True)
         self.role_select = discord.ui.RoleSelect(required=False, min_values=0, max_values=1)
         self.member_select = discord.ui.UserSelect(required=False, min_values=0, max_values=1)
